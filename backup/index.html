@@ -1808,7 +1808,7 @@ body.updOpen #notice{display:none!important}
     n = String(n || "").replace(/^7-11\s*/i, "").replace(/門市$/, "").trim();
     return "7-11 " + n + "門市";
   }
-  function svArea(d){ return ({ 1:"基隆", 2:"汐止", 3:"台北", 4:"新北" })[d] || "其他"; }
+  function svArea(d){ return ({ 1:"基隆", 2:"汐止", 3:"台北", 4:"新北", 5:"桃園" })[d] || "其他"; }
   function svMeta(x){ return svArea(x.d) + "・" + (x.t || "") + "・" + (x.i || ""); }
   var PSEN = SVEN.map(function(x){ return { b:"7-11", n:svFull(x.n).replace(/^7-11\s*/, ""), m:svMeta(x), s:(x.a || ""), x:x.x, y:x.y }; }).concat(FAM_DEFAULT.map(function(x){ return { b:x.b, n:x.n, m:x.m, s:x.s, x:x.x, y:x.y }; })).concat(HL_DEFAULT.map(function(x){ return { b:x.b, n:x.n, m:x.m, s:x.s, x:x.x, y:x.y, k:x.k }; }));
   var MKEN = PX_DEFAULT.map(function(x){ return { b:x.b, n:x.n, m:x.m, s:x.s, x:x.x, y:x.y }; }).concat(LCJ_DEFAULT.map(function(x){ return { b:x.b, n:x.n, m:x.m, s:x.s, x:x.x, y:x.y }; }));
